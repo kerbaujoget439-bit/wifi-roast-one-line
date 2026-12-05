@@ -8,12 +8,14 @@ this repository.
 
 import os
 
-# REVISED: the one-corner router angle — more concrete, fresher
-# comparison, and the punchline reverses at the end instead of
-# explaining. The flat is split into internet vs. hope.
+# FINISHER REVISION: the betrayal-timing angle — Wi-Fi waits for the
+# worst moment (on camera with the boss) and freezes the entrant's
+# face; the punchline reverses into a museum exhibit titled
+# "Man Buffering" — a fresh comparison, humiliation sting, and the
+# strongest image lands last.
 ENTRY = (
-    "My Wi-Fi only works in the corner by the plant, so I pay full rent "
-    "for a flat where one square metre has internet and the rest has hope."
+    "My Wi-Fi waits until I'm on camera with my boss, then freezes my "
+    "face mid-sentence \u2014 a museum exhibit titled \u201cMan Buffering\u201d."
 )
 
 
