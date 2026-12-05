@@ -8,11 +8,12 @@ this repository.
 
 import os
 
-# DRAFT: full bars that lie, then the freeze mid-sentence.
+# REVISED: the one-corner router angle — more concrete, fresher
+# comparison, and the punchline reverses at the end instead of
+# explaining. The flat is split into internet vs. hope.
 ENTRY = (
-    "My Wi-Fi shows full bars, then freezes mid-sentence \u2014 a weatherman "
-    "in a thunderstorm: all confidence, no signal, and I'm the one standing "
-    "in the rain."
+    "My Wi-Fi only works in the corner by the plant, so I pay full rent "
+    "for a flat where one square metre has internet and the rest has hope."
 )
 
 
